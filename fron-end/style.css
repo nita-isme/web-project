@@ -1,0 +1,226 @@
+/* General Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Kantumruy Pro', sans-serif;
+}
+
+body {
+    background-color: #fdfdfd;
+}
+
+/* Navigation */
+nav {
+    width: 100%;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 45px;
+    border-radius: 50%;
+}
+
+.logo span {
+    font-weight: 700;
+    color: #333;
+    font-size: 1.2rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+    padding: 8px 15px;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+nav ul li a:hover {
+    color: #00a8ff;
+    background: #f0f9ff;
+}
+
+/* Dropdown */
+.dropdown { position: relative; }
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: #fff;
+    min-width: 200px;
+    top: 100%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    padding: 10px 0;
+}
+
+.dropdown:hover .dropdown-content { display: block; }
+
+.dropdown-content li a {
+    display: block;
+    padding: 10px 20px;
+    font-size: 0.9rem;
+}
+
+/* Search Box */
+.search-wrapper {
+    display: flex;
+    background: #f1f3f5;
+    border-radius: 30px;
+    padding: 5px 15px;
+    align-items: center;
+}
+
+.search-select {
+    background: transparent;
+    border: none;
+    border-right: 1px solid #ccc;
+    outline: none;
+    padding-right: 10px;
+    font-size: 0.85rem;
+}
+
+.search {
+    background: transparent;
+    border: none;
+    padding: 5px 10px;
+    outline: none;
+}
+
+.heart-icon {
+    font-size: 24px;
+    margin-left: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.heart-icon:hover { color: #ff4757; }
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    background: linear-gradient(to right, #f0f9ff, #ffffff);
+    margin-top: 50px;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.main-tag h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.main-tag h1 span { color: #00a8ff; }
+
+.main-tag p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.main-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #ff7979;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #ff5252;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255,121,121,0.4);
+}
+
+.main-img img {
+    width: 100%;
+    max-width: 550px;
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.1));
+}
+
+/* About Section */
+.about {
+    padding: 100px 8%;
+    background-color: #effafc;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-img img {
+    width: 450px;
+    border-radius: 20px;
+}
+
+.about-tag h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.about-tag p {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+.about-btn {
+    padding: 10px 25px;
+    border: 2px solid #ff7979;
+    color: #ff7979;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background: #ff7979;
+    color: #fff;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .main, .about-container {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        text-align: center;
+    }
+    nav ul { display: none; } /* លាក់ Menu លើទូរស័ព្ទ (អាចថែម Hamburger Menu ក្រោយ) */
+}

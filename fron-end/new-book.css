@@ -1,0 +1,177 @@
+/* ==========================================================================
+   Upload Book Form Style (new-book.css)
+   ========================================================================== */
+
+/* រៀបចំលំហរទូទៅសម្រាប់អេក្រង់ */
+.upload-container {
+    max-width: 600px;
+    margin: 120px auto 40px auto; /* 120px ខាងលើដើម្បីគេចផុតពី Header */
+    padding: 0 20px;
+    font-family: 'Kantomruy Pro', 'Poppins', sans-serif;
+}
+
+/* ផ្ទាំងប្រអប់ទម្រង់ Form (Card) */
+.upload-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ចំណងជើងធំ Upload BOOKS */
+.upload-card h1 {
+    font-size: 1.7rem;
+    color: #1e293b;
+    text-align: center;
+    margin-bottom: 5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.upload-card .subtitle {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+/* គ្រប់គ្រងប្រអប់ Input នីមួយៗ */
+.form-group {
+    margin-bottom: 22px;
+}
+
+/* អក្សរលប៊ែល (Label) លើប្រអប់បញ្ចូល */
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 0.95rem;
+}
+
+/* រចនាប្រអប់ជ្រើសរើសប្រភេទ (Select Dropdown) */
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #334155;
+    background-color: #f8fafc;
+    outline: none;
+    transition: all 0.2s;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+select:focus {
+    border-color: #10b981; /* ផ្លាស់ប្តូរទៅពណ៌បៃតងពេល Focus ឱ្យត្រូវតាមស្ទាយ Upload */
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+/* រចនាប្រអប់វាយអក្សរ (Title, Author, Text) */
+input[type="text"] {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #334155;
+    background-color: #f8fafc;
+    transition: all 0.2s;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus {
+    border-color: #10b981;
+    background-color: #ffffff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+/* ==========================================================================
+   រចនាប្រអប់ Upload ឯកសារ (File Inputs) ឱ្យមើលទៅស្អាតប្លែកភ្នែក
+   ========================================================================== */
+.file-drop-area {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 12px;
+    background-color: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: background-color 0.2s;
+}
+
+.file-drop-area:hover {
+    background-color: #f1f5f9;
+}
+
+.file-drop-area input[type="file"] {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0; /* លាក់ Input ដើមរបស់ Browser ចោល */
+    cursor: pointer;
+}
+
+.file-custom-text {
+    font-size: 0.9rem;
+    color: #64748b;
+    font-weight: 400;
+}
+
+/* ==========================================================================
+   រចនាប៊ូតុង Actions (Upload & Cancel)
+   ========================================================================== */
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+/* ប៊ូតុង Upload (ពណ៌បៃតង) */
+.btn-upload {
+    flex: 2; /* ឱ្យប៊ូតុង Upload ធំជាង */
+    background-color: #10b981; 
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    box-shadow: 0 4px 6px rgba(16, 185, 129, 0.1);
+}
+
+.btn-upload:hover {
+    background-color: #059669;
+}
+
+/* ប៊ូតុង Cancel (ពណ៌ប្រផេះស្រាល) */
+.btn-cancel {
+    flex: 1;
+    background-color: #e2e8f0;
+    color: #475569;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    text-align: center;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn-cancel:hover {
+    background-color: #cbd5e1;
+}
+
+/* Effect ពេលចុចលើប៊ូតុង */
+.btn-upload:active, .btn-cancel:active {
+    transform: scale(0.98);
+}

@@ -1,0 +1,155 @@
+.dashboard-container {
+    max-width: 1200px;
+    margin: 110px auto 40px auto; /* 110px ខាងលើដើម្បីគេចផុតពី Header ពណ៌សកម្ពស់ 75px */
+    padding: 0 20px;
+    font-family: 'Kantumruy Pro', 'Poppins', sans-serif;
+}
+
+/* ផ្នែកក្បាល Dashboard ចំណងជើង និង ប៊ូតុង បង្ហោះសៀវភៅ */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 15px;
+}
+
+.dashboard-header h1 {
+    font-size: 1.6rem;
+    color: #1e293b;
+    font-weight: 700;
+}
+
+/* រចនាប៊ូតុង Upload Books ពណ៌បៃតង */
+.btn-upload {
+    background-color: #10b981; 
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: background 0.2s, transform 0.1s;
+    box-shadow: 0 4px 6px rgba(16, 185, 129, 0.2);
+}
+
+.btn-upload:hover {
+    background-color: #059669;
+}
+
+.btn-upload:active {
+    transform: scale(0.98);
+}
+
+/* 
+   រចនាតារាង (Styled Table)
+*/
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden; /* ឱ្យគែមតារាងមានរាងមូលស្អាត */
+}
+
+.styled-table thead tr {
+    background-color: #1a47a1; /* ពណ៌ខៀវដូចរបារពណ៌ខៀវមុនរបស់អ្នក */
+    color: #ffffff;
+    text-align: left;
+    font-weight: bold;
+}
+
+.styled-table th, 
+.styled-table td {
+    padding: 14px 16px;
+    vertical-align: middle; /* ឱ្យអក្សរ និងរូបភាពនៅចំកណ្តាលជួរដេកជានិច្ច */
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* ផាត់ពណ៌ដេញជួរ (ជួរឆ្លាស់ពណ៌) ងាយស្រួលមើល */
+.styled-table tbody tr:nth-of-type(even) {
+    background-color: #f8fafc;
+}
+
+/* ពេលដាក់កណ្តុរលើជួរណា នឹងលោតពណ៌ហាយឡាយតិចៗ */
+.styled-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* កំណត់ទំហំរូបភាពសៀវភៅឱ្យប៉ុនៗគ្នា និងមានស្រមោលស្អាត */
+.td-img img {
+    width: 55px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    display: block;
+}
+
+.td-title {
+    font-weight: bold;
+    color: #1e293b;
+    max-width: 200px;
+}
+
+.td-author {
+    color: #475569;
+}
+
+/* គ្រប់គ្រងអត្ថបទពិពណ៌នា និងឈ្មោះ PDF កុំឱ្យវែងអូសក្រឡាពេក */
+.td-text, .td-pdf {
+    max-width: 220px;
+    color: #64748b;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; /* បើវែងពេក វានឹងកាត់លោតសញ្ញា ... ស្វ័យប្រវត្តិ */
+}
+
+/*
+   រចនាប៊ូតុង Actions (Edit & Delete) */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px; /* ចន្លោះរវាងប៊ូតុងទាំងពីរ */
+}
+
+.btn-edit, 
+.btn-delete {
+    padding: 7px 14px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.1s;
+    border: none;
+    display: inline-block;
+}
+
+/* ស្ទាយប៊ូតុង Edit (ពណ៌លឿងទុំ) */
+.btn-edit {
+    background-color: #f59e0b;
+    color: white;
+}
+
+.btn-edit:hover {
+    background-color: #d97706;
+}
+
+/* ស្ទាយប៊ូតុង Delete (ពណ៌ក្រហម) */
+.btn-delete {
+    background-color: #ef4444;
+    color: white;
+}
+
+.btn-delete:hover {
+    background-color: #dc2626;
+}
+
+.btn-edit:active, .btn-delete:active {
+    transform: scale(0.95);
+}

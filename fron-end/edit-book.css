@@ -1,0 +1,156 @@
+
+/* រៀបចំលំហរទូទៅសម្រាប់អេក្រង់ */
+.edit-container {
+    max-width: 600px;
+    margin: 120px auto 40px auto; /* 120px ខាងលើដើម្បីគេចផុតពី Header ពណ៌ស */
+    padding: 0 20px;
+    font-family: 'Kantumruy Pro', 'Poppins', sans-serif;
+}
+
+/* ផ្ទាំងប្រអប់ទម្រង់ Form (Card) */
+.edit-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ចំណងជើងធំ EDITE BOOKS */
+.edit-card h1 {
+    font-size: 1.7rem;
+    color: #1e293b;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 15px;
+}
+
+/* គ្រប់គ្រងប្រអប់ Input នីមួយៗ */
+.form-group {
+    margin-bottom: 22px;
+}
+
+/* អក្សរលប៊ែល (Label) លើប្រអប់បញ្ចូល */
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 0.95rem;
+}
+
+/* រចនាប្រអប់វាយអក្សរ (Title, Author, Text) */
+input[type="text"] {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #334155;
+    background-color: #f8fafc;
+    transition: all 0.2s;
+    box-sizing: border-box; /* ការពារកុំឱ្យ Input រីកហៀរចេញក្រៅ */
+}
+
+/* ពេលឃ្លិកចំប្រអប់វាយអក្សរ (Focus) ឱ្យលោតពណ៌ខៀវ */
+input[type="text"]:focus {
+    border-color: #1a47a1;
+    background-color: #ffffff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(26, 71, 161, 0.15);
+}
+
+/*
+   រចនាផ្នែកបង្ហាញរូបភាពក្រប (Cover Preview) */
+.cover-preview-section {
+    background-color: #f8fafc;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px dashed #cbd5e1;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* ប្រអប់ដាក់រូបភាពសៀវភៅ */
+.cover-preview-section .img-box {
+    width: 110px;
+    height: 155px;
+    margin: 10px auto 15px auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.cover-preview-section .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/*
+   រចនាប្រអប់ Input សម្រាប់ Upload ឯកសារ (Files)*/
+input[type="file"] {
+    display: block;
+    margin: 8px auto 0 auto;
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+/* ពណ៌សម្គាល់ឈ្មោះ PDF បច្ចុប្បន្ន */
+.pdf-name {
+    color: #2563eb;
+    font-weight: 600;
+    font-style: italic;
+}
+
+/* ==========================================================================
+   រចនាប៊ូតុង Actions (Update & Cancel)
+   ========================================================================== */
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+/* ប៊ូតុង Update (ពណ៌ខៀវដិត) */
+.btn-update {
+    flex: 2; /* ឱ្យប៊ូតុង Update ធំជាងប៊ូតុងផ្ដាច់ចោល */
+    background-color: #1a47a1; 
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn-update:hover {
+    background-color: #113073;
+}
+
+/* ប៊ូតុង Cancel (ពណ៌ប្រផេះស្រាល) */
+.btn-cancel {
+    flex: 1;
+    background-color: #e2e8f0;
+    color: #475569;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    text-align: center;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn-cancel:hover {
+    background-color: #cbd5e1;
+}
+
+/* ពេលចុចលើប៊ូតុងទាំងពីរឱ្យរួមតូចបន្តិច (Click Effect) */
+.btn-update:active, .btn-cancel:active {
+    transform: scale(0.98);
+}
